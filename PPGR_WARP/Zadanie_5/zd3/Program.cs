@@ -51,7 +51,6 @@ class Program
             malejaco[i] = tab[i];
         }
 
-        // Sortowanie bąbelkowe - malejąco
         for (int i = 0; i < malejaco.Length - 1; i++)
         {
             for (int j = 0; j < malejaco.Length - 1 - i; j++)
