@@ -29,7 +29,6 @@ class Program
             rosnaco[i] = tab[i];
         }
 
-        // Sortowanie bąbelkowe - rosnąco
         for (int i = 0; i < rosnaco.Length - 1; i++)
         {
             for (int j = 0; j < rosnaco.Length - 1 - i; j++)
